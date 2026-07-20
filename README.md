@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Naga Jyothi Bhavani 👋
 
-<!--
-**nagajyothibhavanichamakuri/nagajyothibhavanichamakuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍🎓 About Me
+- B.Sc. Data Science Student
+- Learning Python, SQL, Data Analytics & DSA
+- Interested in Problem Solving and Software Development
 
-Here are some ideas to get you started:
+## 💻 Skills
+- Python
+- SQL
+- Data Analytics
+- DSA
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- Data Structures & Algorithms
+- Git & GitHub
+- Data Science
+
+## 🎯 Goal
+To build real-world projects, improve problem-solving skills, and become a skilled software professional.
+
+## 📫 Connect with Me
+- GitHub: https://github.com/nagajyothibhavanichamakuri
